@@ -8,7 +8,7 @@ Classes that inherit this interface take the built request configuration and tur
 
 ---
 
-* [`send<T extends Response> (request: Request) : Promise<T>`]()
+* [`send<T extends Response> (request: Request) : Promise<T>`](#sendt-extends-response-request-request--promiset)
 
 ---
 
