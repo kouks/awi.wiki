@@ -1,5 +1,3 @@
-# API Reference
-
 All of Awi's functionality summed up.
 
 * [`interface Client`]() - implemented by `Awi`
