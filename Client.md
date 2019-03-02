@@ -8,6 +8,20 @@ This is the interface implemented by the `Awi` class.
 
 ---
 
+* [`use (interceptor: Interceptor, priority?: number) : Client`](#use-interceptor-interceptor-priority-number--client)
+* [`send<T extends Response> () : Promise<T>`](#sendt-extends-response---promiset)
+* [`get<T extends Response> (path?: string) : Promise<T>`](#gett-extends-response-path-string--promiset)
+* [`delete<T extends Response> (path?: string) : Promise<T>`](#deletet-extends-response-path-string--promiset)
+* [`head<T extends Response> (path?: string) : Promise<T>`](#headt-extends-response-path-string--promiset)
+* [`options<T extends Response> (path?: string) : Promise<T>`](#optionst-extends-response-path-string--promiset)
+* [`post<T extends Response> (path?: string, body?: any) : Promise<T>`](#postt-extends-response-path-string-body-any--promiset)
+* [`put<T extends Response> (path?: string, body?: any) : Promise<T>`](#putt-extends-response-path-string-body-any--promiset)
+* [`patch<T extends Response> (path?: string, body?: any) : Promise<T>`](#patcht-extends-response-path-string-body-any--promiset)
+* [`body<T> (path?: string) : Promise<T>`](#bodyt-path-string--promiset)
+* [`optional<T> (path?: string) : Promise<Optional<T>>`](#optionalt-path-string--promiseoptionalt)
+
+---
+
 #### `use (interceptor: Interceptor, priority?: number) : Client`
 
 Provides a way to intercept any request directly. The callback takes in an instance of Request and alters its contents. The return value is disregarded.
