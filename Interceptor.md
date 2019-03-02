@@ -8,7 +8,7 @@ This is the type used for all interceptor functions.
 
 ---
 
-#### `type Interceptor = (request: Request) => Promise<any>`
+#### `(request: Request) => Promise<any>`
 
 The heart of Awi - the interceptor type used in every `.use` call. It takes the current state of the request and the user's callback edits the contents.
 
