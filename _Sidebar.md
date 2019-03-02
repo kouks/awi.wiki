@@ -1,5 +1,7 @@
 ### [Home](https://github.com/kouks/awi/wiki)
 
+---
+
 ### [API Reference](https://github.com/kouks/awi/wiki/API-Reference)
 
 * [Client](https://github.com/kouks/awi/wiki/Client)
