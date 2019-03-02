@@ -4,6 +4,8 @@
 import { Client } from 'awi'
 ```
 
+This is the interface implemented by the `Awi` class.
+
 ---
 
 #### `use (interceptor: Interceptor, priority?: number) : Client`
