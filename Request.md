@@ -8,6 +8,21 @@ This is the object that is modified via the `Awi.use` method and then passed to 
 
 ---
 
+* [`base: string`](#base-string-default-)
+* [`path: string`](#path-string-default-)
+* [`method: Method`](#method-method-default-methodget)
+* [`body: any`](#body-any-default-null)
+* [`query: { [key: string]: string }`](#query--key-string-string--default-)
+* [`headers: { [key: string]: string }`](#headers--key-string-string--default-)
+* [`timeout: number`](#timeout-number-default-0)
+* [`authentication.username: string | null`](#authenticationusername-string--null-default-null)
+* [`authentication.password: string | null`](#authenticationpassword-string--null-default-null)
+* [`response.type: ResponseType`](#responsetype-responsetype-default-responsetypejson)
+* [`response.encoding: string`](#responseencoding-string-default-utf8)
+* [`executor: Optional<Executor>`](#executor-optionalexecutor-default-new-none)
+
+---
+
 #### `base: string` default `''`
 
 The request base URL.
