@@ -1,1 +1,1 @@
-Welcome to the awi wiki!
+* [API Reference](https://github.com/kouks/awi/wiki/API-Reference)
