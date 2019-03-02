@@ -54,7 +54,7 @@ The query added to the request.
 
 #### `headers: { [key: string]: string }` default `{}`
 
-The headers added to the request. Note that Awi has default interceptors that assign some basic headers based on the state of the request at its execution. These headers are `Accept` and `Content-Type`
+The headers added to the request. Note that Awi has default interceptors that assign some basic headers based on the state of the request at its execution. These headers are `Accept` and `Content-Type`.
 
 ---
 
