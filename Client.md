@@ -147,4 +147,4 @@ A request helper that only returns the body of the response and instead of rejec
 
 * `HttpException` - If something goes wrong when executing the request
 
---
+---
