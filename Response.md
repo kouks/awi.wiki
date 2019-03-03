@@ -9,7 +9,7 @@ The extendable interface for every response.
 ---
 
 * [`body: any`](#body-any)
-* [`status: Status`](#status-status)
+* [`status: number`](#status-status)
 * [`headers: { [key: string]: string }`](#headers--key-string-string-)
 
 ---
@@ -19,7 +19,7 @@ The extendable interface for every response.
 The response body. This is an 'any' type by default as the response can be anything but developers are encouraged to extend this interface and type their own responses.
 
 ---
-#### `status: Status`
+#### `status: number`
 
 The response status.
 
